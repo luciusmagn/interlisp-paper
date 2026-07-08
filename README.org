@@ -1,0 +1,41 @@
+#+title: Interlisp Paper
+
+A serif-forward, black on off-white, dither-aware design language for
+interfaces, websites, manuals, and covers, in the lineage of Xerox PARC,
+the Alto and Star, and Medley Interlisp. One substrate (=#FFFEFA=), black
+ink, Times New Roman, 1-bit dither, windows with black titlebars.
+
+* Files
+
+| File                       | What it is                                             |
+|----------------------------+--------------------------------------------------------|
+| =DESIGN.md=                | The full canonical specification                       |
+| =SKILL.md=                 | Working digest for coding agents (Agent Skills format) |
+| =AGENTS.md=                | Entry point for Codex-style agents                     |
+| =paper.css=                | Reference stylesheet (the canon)                       |
+| =fonts/=                   | Times New Roman and Nimbus Roman Mono, four true faces each, woff2 + ttf |
+| =examples/stress-test.html= | Every common widget rendered in the language, with known gaps listed at the end |
+
+* Using the stylesheet
+
+Copy =paper.css= and =fonts/= so that the font URLs
+(=url("fonts/...")=) resolve, link the stylesheet, and write plain HTML.
+Application-specific styles go in a separate layer loaded after it; the
+canon file stays byte-identical across projects.
+
+* Using it with agents
+
+For Claude Code, this repository is shaped as a skill: place it (or link
+it) at =.claude/skills/interlisp-paper/= in a project and the agent loads
+=SKILL.md= when doing visual work, reading =DESIGN.md= and the examples on
+demand. For Codex and similar agents, =AGENTS.md= points at the same files
+and states the hard bans; it is read automatically from the repository
+root. Both digests are plain Markdown, so any agent that can read files
+can use them.
+
+* Provenance
+
+Extracted from the Hiisi repository, where the specification is maintained,
+and from =ls-landing=, whose =paper.css= is the canonical implementation.
+This repository mirrors them; when in doubt, the Hiisi copy of =DESIGN.md=
+is the source of truth.
