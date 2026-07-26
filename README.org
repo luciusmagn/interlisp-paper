@@ -13,7 +13,7 @@ ink, Times New Roman, 1-bit dither, windows with black titlebars.
 | =SKILL.md=                 | Working digest for coding agents (Agent Skills format) |
 | =AGENTS.md=                | Entry point for Codex-style agents                     |
 | =paper.css=                | Reference stylesheet (the canon)                       |
-| =fonts/=                   | Times New Roman and Nimbus Roman Mono, four true faces each, woff2 + ttf |
+| =fonts/=                   | Times New Roman and CMU Typewriter Text, four true faces each, woff2 + ttf |
 | =examples/stress-test.html= | Every common widget rendered in the language, with known gaps listed at the end |
 
 * Using the stylesheet

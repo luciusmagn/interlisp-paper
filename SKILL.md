@@ -43,9 +43,8 @@ before inventing.
 
 5. Times New Roman is the voice, self-hosted as four true faces (regular,
    bold, italic, bold italic), weights mapped to 400/700, never synthesized.
-   Code is Nimbus Roman Mono, same four true faces. Nimbus runs optically
-   small and loose: code blocks 15px (not 13px), inline code 0.94em, always
-   `letter-spacing: -0.05em`.
+   Code is CMU Typewriter Text, same four true faces. Keep code near body
+   size: code blocks 15px, inline code about 0.92em, `letter-spacing: 0`.
 6. Emphasis is typographic, never tonal: the four faces at the right sizes
    carry hierarchy, state, and syntax. Gray text and colored text are both
    forbidden ways to de-emphasize or emphasize.

@@ -147,10 +147,10 @@ fontFamilies:
   serifCanonical: '"Times New Roman", Times, "Nimbus Roman No9 L", "Liberation Serif", serif'
   serifReadable: '"Times New Roman", Times, Georgia, "Nimbus Roman No9 L", "Liberation Serif", serif'
   sansUtility: 'Arial, Helvetica, "Helvetica Neue", sans-serif'
-  mono: '"Nimbus Roman Mono", "Courier New", Courier, "Liberation Mono", monospace'
+  mono: '"CMU Typewriter Text", "Courier New", Courier, "Liberation Mono", monospace'
   bitmapOptional: 'Geneva, ChicagoFLF, Monaco, "Courier New", monospace'
   serifDelivery: "Self-host the canonical serif as four true faces (regular, bold, italic, bold italic), woff2 first with truetype fallback, font-display swap, weights mapped explicitly to 400/700 so browsers never synthesize bold or italic; the system stack is the fallback, not the source."
-  monoDelivery: "Self-host Nimbus Roman Mono as four true faces (regular, bold, italic, bold italic) exactly like the serif: woff2 first with truetype fallback, font-display swap, weights mapped to 400/700. Courier New is the fallback stack, not the canonical face."
+  monoDelivery: "Self-host CMU Typewriter Text as four true faces (regular, bold, italic, bold italic) exactly like the serif: woff2 first with truetype fallback, font-display swap, weights mapped to 400/700. Courier New is the fallback stack, not the canonical face."
 
 typography:
   hero:
@@ -828,17 +828,17 @@ Do not pair Times New Roman with a fashionable contemporary sans-serif as a domi
 
 Use monospace for code, commands, paths, REPL text, logs, object IDs, and keyboard shortcuts.
 
-The canonical monospace is **Nimbus Roman Mono**, a monospaced companion to the Times voice. It keeps listings in the same serif register as the page, and because it ships real bold, italic, and bold italic faces, the Algol-style monochrome highlighting (22.11) gets true faces instead of synthesized ones.
+The canonical monospace is **CMU Typewriter Text**, the Computer Modern typewriter face. It keeps listings plain and procedural, and because it ships real bold, italic, and bold italic faces, the Algol-style monochrome highlighting (22.11) gets true faces instead of synthesized ones.
 
 Canonical stack:
 
 ```css
-font-family: "Nimbus Roman Mono", "Courier New", Courier, "Liberation Mono", monospace;
+font-family: "CMU Typewriter Text", "Courier New", Courier, "Liberation Mono", monospace;
 ```
 
 Self-host it exactly like the serif: four true faces, woff2 first with truetype fallback, `font-display: swap`, weights mapped explicitly to 400/700. Courier New is the fallback, not the voice.
 
-Nimbus Roman Mono runs optically small and loose at a given point size. Compensate at the face level: set code one to two pixels larger than the Courier-era size (15px blocks where 13px used to sit, 0.94em inline) and track it with `letter-spacing: -0.05em`. Tracking applies uniformly per character, so column alignment survives.
+CMU Typewriter Text sits close to body size without the loose metrics of the previous mono. Keep code near body size (15px blocks, about 0.92em inline) and leave `letter-spacing` at `0`. Tracking is unnecessary here; column alignment is already monospace-native.
 
 The monospace layer should feel procedural and plain. Avoid decorative coding fonts unless the project specifically requires them.
 
@@ -2656,8 +2656,8 @@ Rules:
 ```css
 pre,
 code {
-  font-family: "Nimbus Roman Mono", "Courier New", Courier, monospace;
-  letter-spacing: -0.05em;
+  font-family: "CMU Typewriter Text", "Courier New", Courier, monospace;
+  letter-spacing: 0;
 }
 
 pre {
@@ -3041,7 +3041,7 @@ Body copy, procedures, tables, screenshots, diagrams.
   --bitmap-hatch: var(--bitmap-hatch-diagonal);
   --bitmap-stripe: var(--bitmap-stripe-horizontal);
   --font-serif: "Times New Roman", Times, "Nimbus Roman No9 L", "Liberation Serif", serif;
-  --font-mono: "Nimbus Roman Mono", "Courier New", Courier, "Liberation Mono", monospace;
+  --font-mono: "CMU Typewriter Text", "Courier New", Courier, "Liberation Mono", monospace;
 }
 
 * {

@@ -44,7 +44,7 @@ pre {
   background: var(--paper);
   font-family: var(--font-mono);
   font-size: 15px;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
   line-height: 1.42;
   overflow-x: auto;
 }
@@ -197,7 +197,7 @@ pre kbd {
 .toc-number {
   font-family: var(--font-mono);
   font-size: 14px;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
   min-width: 2ch;
   text-align: right;
 }
@@ -293,7 +293,7 @@ figcaption {
   font-family: var(--font-mono);
   font-size: 13px;
   font-weight: 700;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
   margin-right: 6px;
 }
 

@@ -541,7 +541,7 @@ details.window > summary::-webkit-details-marker {
 .stepper .step-number {
   font-family: var(--font-mono);
   font-size: 13px;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
   font-weight: 700;
 }
 
