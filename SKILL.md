@@ -61,16 +61,20 @@ before inventing.
 9. Top-level content is either a titled window or plain flow on the
    substrate. A bare bordered box with no titlebar is not a legal top-level
    container. Window anatomy: 1px ink border, black titlebar (26px min,
-   white bold 14px text), body on the substrate, dithered shadow band
-   offset 15px (`.window::after`).
+    white bold 14px text), body on the substrate, dithered shadow band
+    offset 15px (`.window::after`), and `margin-bottom: 20px`. The absolute
+    shadow occupies no layout space; reserve its 15px band plus 5px clearance
+    before following text, lists, controls, or other content.
 10. Window spam is not permissible. A good surface is mostly plain text,
     tables, and controls, with windows reserved for the objects that deserve
     frames. If everything is a window, nothing is.
 11. The titlebar is the label. Never repeat the titlebar text inside the
     body; adjacent surfaces name their own role instead of echoing.
-12. Windows never touch. Gaps must clear the 15px shadow band; 32px is the
-    floor. Windows stacked in a column share one width; windows side by side
-    share one height unless content genuinely cannot fill the frame.
+12. Windows never touch. Gaps between window frames must clear the 15px
+    shadow band; 32px is the floor. Check window-to-content clearance as well
+    as window-to-window clearance at desktop and narrow widths. Windows
+    stacked in a column share one width; windows side by side share one height
+    unless content genuinely cannot fill the frame.
 13. Horizontal divider rules are forbidden everywhere. No `<hr>`, no
     border-as-separator, no rule under a search bar or between sections.
     Grid lines inside tables, property sheets, forms, and figures are object

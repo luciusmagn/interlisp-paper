@@ -20,8 +20,9 @@ ink, Times New Roman, 1-bit dither, windows with black titlebars.
 
 Copy =paper.css= and =fonts/= so that the font URLs
 (=url("fonts/...")=) resolve, link the stylesheet, and write plain HTML.
-Application-specific styles go in a separate layer loaded after it; the
-canon file stays byte-identical across projects.
+Application-specific styles go in a separate layer loaded after it.
+Synchronize shared component rules with =ls-landing/paper.css=, whose
+additional application sections belong to the landing site.
 
 * Using it with agents
 

@@ -15,5 +15,9 @@ asymmetric borders such as `border-left` accent edges. One substrate
 `#FFFEFA`, black ink, dither as the only intermediate tone, sentence case
 everywhere, inversion swaps background and text together.
 
-When editing `paper.css`, keep it byte-identical with the canon in the
-`ls-landing` repository; application styles belong in a separate layer.
+When editing shared component rules in `paper.css`, synchronize those rules with
+`ls-landing/paper.css`; its additional application sections belong to that site.
+Keep new application styles in a separate layer. A shadowed `.window` reserves
+20px below its frame: 15px for the absolute-positioned band and 5px clearance
+before any following content. Verify the painted shadow bounds against text,
+controls, and neighboring windows at desktop and narrow widths.

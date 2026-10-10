@@ -1435,6 +1435,7 @@ Solid black offset shadows read as a third tone next to ink rules and are not pa
 ```css
 .window {
   position: relative;
+  margin-bottom: 20px; /* 15px shadow band plus 5px clearance. */
 }
 
 .window::after {
@@ -1451,7 +1452,7 @@ Do not use soft blurred shadows, opacity shadows, translucent overlays, `rgba()`
 
 One depth cue per plane. A window resting on the workspace gets the dithered band. A modal dialog rests on the dithered backdrop, and the backdrop already is its elevation, so a modal window carries no shadow band of its own. Stacking backdrop plus shadow bleeds tone over the overlay and forces phantom scrollbars inside the dialog.
 
-The band also sets the minimum breathing room between windows: neighboring windows must be spaced so that no window's shadow band touches another window. The 32px baseline gap clears the 15px band with room to spare; anything tighter is too close.
+The absolutely positioned band occupies no space in normal flow. Reserve 20px below each shadowed window: 15px for the band and 5px of clear paper before following text, lists, controls, or other content. Keep the full painted bounds clear at narrow widths too. Layouts containing neighboring windows use a gap of at least 32px between their frames, horizontally and vertically.
 
 ## 11. Interface Design
 
